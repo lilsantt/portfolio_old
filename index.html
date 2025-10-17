@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Портфолио фронтенд-разработчика Антона Лебедева"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon-32x32.png"
+    />
+    <link rel="preload" href="style.css" as="style" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Lilsant Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/splitting/dist/splitting.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/splitting/dist/splitting.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/splitting/dist/splitting-cells.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header__logo-block">
+          <a
+            href="#"
+            class="header__logo"
+            aria-label="Lilsant - главная страница"
+            >Lilsant</a
+          >
+        </div>
+        <nav class="header__nav" aria-label="Основная навигация">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a href="#about" class="header__nav-link">Обо мне</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#projects" class="header__nav-link">Проекты</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#skills" class="header__nav-link">Навыки</a>
+            </li>
+            <li class="header__nav-item">
+              <a href="#contacts" class="header__nav-link">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <section class="information" aria-labelledby="main-heading">
+          <div class="information__about">
+            <h1 class="information__title" id="main-heading">
+              Привет, меня зовут Антон Лебедев
+              <span class="information__hand" aria-hidden="true">👋</span>
+            </h1>
+            <p class="information__subtitle">
+              I`m
+              <span class="information__subtitle-text"></span
+              ><span class="pipe" aria-hidden="true">|</span>
+            </p>
+            <div class="information__buttons">
+              <a class="button button-yellow link link-btn" href="#projects"
+                >Список работ</a
+              >
+              <a class="link link-btn button" href="#contacts">Контакты</a>
+            </div>
+          </div>
+          <img
+            class="information__image"
+            src="images/image.svg"
+            alt="Антон Лебедев - фронтенд разработчик"
+            loading="lazy"
+          />
+        </section>
+        <section id="about" class="about" aria-labelledby="about-heading">
+          <div class="about__main">
+            <h2 class="title" id="about-heading" data-splitting="chars">
+              Обо мне
+            </h2>
+            <p class="about__description" data-splitting="words">
+              Front-end разработчик. Занимаюсь web-разработкой около года. За
+              это время успел поработать с несколькими клиентами и выполнить ряд
+              небольших заказов на фрилансе. Сейчас хочу развиваться дальше — в
+              команде опытных специалистов, чтобы расти профессионально и
+              перенимать лучшие практики.
+            </p>
+            <p class="about__description" data-splitting="words">
+              Мне 25 лет. Обучался на онлайн-курсах, продолжаю прокачивать
+              навыки и осваивать новые технологии. В свободное время занимаюсь
+              разработкой небольших игр.
+            </p>
+          </div>
+          <div
+            id="contacts"
+            class="about__contacts"
+            aria-labelledby="contacts-heading"
+          >
+            <ul class="about__list">
+              <li class="about__list-item">
+                <div class="about__contacts-img">
+                  <img
+                    src="images/smile.svg"
+                    class="about__contacts-icon"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </div>
+                <div class="about__contacts-info">
+                  <h4 class="about__contacts-title">Имя</h4>
+                  <span class="about__contacts-description">Антон Лебедев</span>
+                </div>
+              </li>
+              <li class="about__list-item">
+                <div class="about__contacts-img">
+                  <img
+                    src="images/mail.svg"
+                    class="about__contacts-icon"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </div>
+                <div class="about__contacts-info">
+                  <h4 class="about__contacts-title">Почта</h4>
+                  <a
+                    href="mailto:lilsant@mail.ru"
+                    class="about__contacts-description about__contacts-link"
+                    >brusnicagv@mail.ru</a
+                  >
+                </div>
+              </li>
+              <li class="about__list-item">
+                <div class="about__contacts-img">
+                  <img
+                    src="images/instagram.svg"
+                    class="about__contacts-icon"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </div>
+                <div class="about__contacts-info">
+                  <h4 class="about__contacts-title">Instagram</h4>
+                  <a
+                    href="https://instagram.com/ont0sha"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="about__contacts-description about__contacts-link"
+                    >@ont0sha</a
+                  >
+                </div>
+              </li>
+              <li class="about__list-item">
+                <div class="about__contacts-img">
+                  <img
+                    src="images/phone.svg"
+                    class="about__contacts-icon"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </div>
+                <div class="about__contacts-info">
+                  <h4 class="about__contacts-title">Телефон</h4>
+                  <a
+                    href="tel:+79962414024"
+                    class="about__contacts-description about__contacts-link"
+                    >+7(996)241-40-24</a
+                  >
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section id="skills" class="skills" aria-labelledby="skills-heading">
+          <div class="skills__inner">
+            <h2 class="title" id="skills-heading" data-splitting="chars">
+              Навыки
+            </h2>
+            <ul class="skills__list">
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/html.svg"
+                    alt="HTML5"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">HTML5</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/css.svg"
+                    alt="CSS3"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">CSS3</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/javascript.svg"
+                    alt="JavaScript"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">JS</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/wordpress.svg"
+                    alt="WordPress"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">WordPress</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/react.svg"
+                    alt="React"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">React</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/ts.svg"
+                    alt="TypeScript"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">TS</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img
+                    class="skills__item-img"
+                    src="images/sass.svg"
+                    alt="Sass"
+                    loading="lazy"
+                  />
+                  <span class="skills__item-title">Sass</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          id="projects"
+          class="projects"
+          aria-labelledby="projects-heading"
+        >
+          <h2 class="title" id="projects-heading" data-splitting="chars">
+            Проекты
+          </h2>
+          <ul class="projects__inner">
+            <li class="projects__card">
+              <div class="projects__card-img">
+                <a href="https://markdowned.vercel.app/" target="_blank">
+                  <img
+                    src="./images/markdowned.png"
+                    alt="Скриншот сайта LBlog - markdown блог"
+                    class="projects__card-image"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+              <div class="projects__info">
+                <a
+                  href="https://markdowned.vercel.app/"
+                  target="_blank"
+                  class="projects__info-link"
+                >
+                  <h3 class="projects__info-title">LBlog - Markdown блог</h3>
+                </a>
+                <span class="projects__info-tech"
+                  >Technologies: NextJS, Module CSS, TypeScript</span
+                >
+                <p class="projects__info-description">
+                  Учебный проект на NextJS. Markdown-блог с SSG типом рендера и
+                  локальным расположением записей. В ходе работы над проектом
+                  изучил основы серверного рендеринга, работу с чтением файлов,
+                  реализовал поиск и пагинацию.
+                </p>
+              </div>
+              <div class="projects__link-container">
+                <a
+                  class="link button button-yellow"
+                  target="_blank"
+                  href="https://markdowned.vercel.app/"
+                  rel="noopener noreferrer"
+                >
+                  Посетить сайт
+                </a>
+                <a
+                  class="link button"
+                  target="_blank"
+                  href="https://github.com/lilsantt/markdowned"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+            </li>
+            <li class="projects__card">
+              <div class="projects__card-img">
+                <a href="https://l-movie-nine.vercel.app/" target="_blank">
+                  <img
+                    src="./images/lmovie.png"
+                    alt="Скриншот сайта LMovie - каталог фильмов"
+                    class="projects__card-image"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+              <div class="projects__info">
+                <a
+                  href="https://l-movie-nine.vercel.app/"
+                  target="_blank"
+                  class="projects__info-link"
+                >
+                  <h3 class="projects__info-title">LMovie - каталог фильмов</h3>
+                </a>
+                <span class="projects__info-tech"
+                  >Technologies: NextJS, Module CSS, TypeScript</span
+                >
+                <p class="projects__info-description">
+                  Учебный проект на NextJS. SSR тип рендера. Приложение
+                  использует API TMDB. В ходе работы над проектом обучился
+                  работе с API, реализовал поиск, пагинацию, фильтрацию,
+                  страницы с подробной информацей о фильмах, актёрах и сериалах.
+                </p>
+              </div>
+              <div class="projects__link-container">
+                <a
+                  class="link button button-yellow"
+                  target="_blank"
+                  href="https://l-movie-nine.vercel.app/"
+                  rel="noopener noreferrer"
+                >
+                  Посетить сайт
+                </a>
+                <a
+                  class="link button"
+                  target="_blank"
+                  href="https://github.com/lilsantt/LMovie"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+            </li>
+            <li class="projects__card">
+              <div class="projects__card-img">
+                <a href="https://сев-звезда.рф" target="_blank">
+                  <img
+                    src="./images/sev-zv.png"
+                    alt="Скриншот сайта Газеты Северная звезда"
+                    class="projects__card-image"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+              <div class="projects__info">
+                <a
+                  href="https://сев-звезда.рф"
+                  target="_blank"
+                  class="projects__info-link"
+                >
+                  <h3 class="projects__info-title">Газета "Северная звезда"</h3>
+                </a>
+                <span class="projects__info-tech"
+                  >Technologies: PHP, CSS3, JS, WordPress</span
+                >
+                <p class="projects__info-description">
+                  Реальный проект на WordPress, разработанный в начале моего
+                  обучение. Сайт для газеты "Северная звезда". В ходе работы
+                  создал тему на WordPress, настроил меню, создал несколько
+                  типов записей, реализовал поиск.
+                </p>
+              </div>
+              <div class="projects__link-container">
+                <a
+                  class="link button button-yellow"
+                  target="_blank"
+                  href="https://сев-звезда.рф"
+                  rel="noopener noreferrer"
+                >
+                  Посетить сайт
+                </a>
+                <a
+                  class="link button"
+                  target="_blank"
+                  style="pointer-events: none; opacity: 0.5"
+                  title="Недоступно"
+                  href="#"
+                  rel="noopener noreferrer"
+                >
+                  GitHub
+                </a>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
